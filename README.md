@@ -1,16 +1,61 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Şeydanur Çakır 👋</h1>
+<h3 align="center">Cybersecurity Researcher · Agentic AI Developer · Computer Engineering Student</h3>
+<p align="center"><i>Building AI agents and keeping them secure.</i></p>
 
-<!--
-**seydanurcakir/seydanurcakir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+- 🎓 B.Sc. Computer Engineering (English), **Düzce University** (expected 2027)
+- 🤖 Currently **Agentic AI Developer** at **GNDLF Technologies** (part-time, remote)
+- 👩‍🏫 **Mentor** at **Sooezy Academy**
+- 🛡️ Focused on **AI agent security**: prompt injection, LLM red-teaming and Zero Trust for agents
+- 💼 Previously 2× intern at **NARPOS**: QA & Testing (2023) and Backend Development with .NET 9 (2025)
+- 📍 İstanbul · Open to **Cybersecurity & Agentic AI** opportunities
+- 📫 How to reach me: **seydanurrcakir@gmail.com**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Connect with me
+
+| Platform | Link |
+|----------|------|
+| LinkedIn | [/in/seydanurrcakir](https://www.linkedin.com/in/seydanurrcakir) |
+| Email | [seydanurrcakir@gmail.com](mailto:seydanurrcakir@gmail.com) |
+
+## 🚀 Projects
+
+- 🧪 **[AI_Agent_Security_Experiments](https://github.com/seydanurcakir/AI_Agent_Security_Experiments)** · *Python, Ollama, promptfoo*
+  Reproducible prompt injection experiments against LLM assistants and agents. The first benchmark runs 40 attacks in five categories (direct, roleplay, obfuscation, multilingual, indirect) against three small open models; they leaked a protected secret in 15% to 78% of the attacks.
+- 🔐 **Agentic-ZeroTrustProxy** · *Go · Graduation project (private, in progress)*
+  A Zero Trust proxy for AI agents.
+- 🚇 **[metro-digitaltwin](https://github.com/seydanurcakir/metro-digitaltwin)** · *TypeScript, React, Three.js* · [Live demo](https://metro-digitaltwin.netlify.app)
+  Simulation-driven 3D digital twin of Stockholm's T14 metro line and the commuter rail to Solna, measuring how fast passengers clear the platforms.
+- 🎙️ **[WebinarSooezyAcademy](https://github.com/seydanurcakir/WebinarSooezyAcademy)** · *HTML, Tailwind CSS, JavaScript* · [Live site](https://webinars.sooezy.academy)
+  Landing page for Sooezy Academy's "Agents on Shift" webinar series and Agentic AI Bootcamp Season 2, with a terminal mode.
+- 💼 **[LLM-Wiki-Jobs](https://github.com/seydanurcakir/LLM-Wiki-Jobs)** · *Python, Obsidian, LLMs*
+  AI-maintained job market knowledge base built on Andrej Karpathy's LLM Wiki pattern, with a dashboard that matches CVs to job postings.
+
+## 🛠️ Tech Stack
+
+| 💻 Languages & Frameworks | 🛡️ Security, AI & Tools |
+|---------------------------|-------------------------|
+| 🔹 Python, Go | 🔸 Prompt Injection & LLM Red-Teaming |
+| 🔹 TypeScript, React, Three.js | 🔸 Ollama, promptfoo |
+| 🔹 C#, .NET 9, Entity Framework Core | 🔸 OWASP Top 10, SIEM (Wazuh) |
+| 🔹 Java, JavaScript, HTML/CSS | 🔸 Wireshark, Nmap |
+| 🔹 Flutter, MS SQL Server | 🔸 Linux (Ubuntu, Kali), Windows Server |
+| 🔹 Testing: Manual, Regression, Unit | 🔸 Git, JIRA, VirtualBox |
+
+## 💼 Experience
+
+- **GNDLF Technologies** · Agentic AI Developer *(Aug 2026 – Present · Part-time · Remote)*
+- **Sooezy Academy** · Mentor *(Aug 2026 – Present · Remote)*
+- **NARPOS** · Backend Development *(Aug 2025 – Sep 2025)*
+  Built the backend of a corporate HR Management System with .NET 9 & EF Core on Onion Architecture, with JWT authentication, role-based access control (RBAC), MemoryCache and Serilog logging.
+- **NARPOS** · Computer Engineering Intern *(Mar 2023 – Sep 2023)*
+  Manual, system, integration and regression testing in an Agile team using JIRA; UI testing with exposure to Flutter.
+
+## 🤝 Community & Leadership
+
+- **BİLMÖK** (Computer Engineering Students Congress) · Executive Board Member *(Mar 2024 – Present)*
+  Re-elected for a second 2-year term; managing events, logistics and budget for Turkey's largest national Computer Engineering students congress.
+
+---
+<p align="center">⭐ Thanks for visiting!</p>
