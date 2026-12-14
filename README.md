@@ -5,10 +5,9 @@
 ---
 
 - 🎓 B.Sc. Computer Engineering (English), **Düzce University** (expected 2027)
-- 🤖 Currently **Agentic AI Developer** at **GNDLF Technologies** (part-time, remote)
-- 👩‍🏫 **Mentor** at **Sooezy Academy**
+- 🤖 Currently **Agentic AI Developer** at **GNDLF Technologies** (Stockholm)
 - 🛡️ Focused on **AI agent security**: prompt injection, LLM red-teaming and Zero Trust for agents
-- 💼 Previously 2× intern at **NARPOS**: QA & Testing (2023) and Backend Development with .NET 9 (2025)
+- 💼 Previously 2× intern at **NARPOS**: QA & Testing(2023) and Backend Development(2025)
 - 📍 İstanbul · Open to **Cybersecurity & Agentic AI** opportunities
 - 📫 How to reach me: **seydanurrcakir@gmail.com**
 
@@ -46,7 +45,6 @@
 ## 💼 Experience
 
 - **GNDLF Technologies** · Agentic AI Developer *(Aug 2026 – Present · Part-time · Remote)*
-- **Sooezy Academy** · Mentor *(Aug 2026 – Present · Remote)*
 - **NARPOS** · Backend Development *(Aug 2025 – Sep 2025)*
   Built the backend of a corporate HR Management System with .NET 9 & EF Core on Onion Architecture, with JWT authentication, role-based access control (RBAC), MemoryCache and Serilog logging.
 - **NARPOS** · Computer Engineering Intern *(Mar 2023 – Sep 2023)*
