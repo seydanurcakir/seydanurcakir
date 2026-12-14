@@ -42,10 +42,10 @@
 
 ## 💼 Experience
 
-- **GNDLF Technologies** · Agentic AI Developer *(Aug 2026 – Present · Part-time · Remote)*
-- **NARPOS** · Backend Development *(Aug 2025 – Sep 2025)*
+- **GNDLF Technologies** · Agentic AI Developer *(· Stockholm, Sweden · Aug 2026 – Present)*
+- **NARPOS** · Backend Development *(· Istanbul, Turkey ·Aug 2025 – Sep 2025 )*
   Built the backend of a corporate HR Management System with .NET 9 & EF Core on Onion Architecture, with JWT authentication, role-based access control (RBAC), MemoryCache and Serilog logging.
-- **NARPOS** · Computer Engineering Intern *(Mar 2023 – Sep 2023)*
+- **NARPOS** · Computer Engineering Intern *(Mar 2023 – Sep 2023 · Istanbul, Turkey)*
   Manual, system, integration and regression testing in an Agile team using JIRA; UI testing with exposure to Flutter.
 
 ## 🤝 Community & Leadership
