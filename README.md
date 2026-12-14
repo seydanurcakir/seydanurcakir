@@ -36,10 +36,10 @@
 
 | Area | Focus & Tools |
 |------|---------------|
-| **🛡️ AI & Agent Security** | OWASP LLM Top 10, Prompt Injection & LLM Red-Teaming, MCP Security, Zero-Trust Architecture for Agents, Guardrails & Evals |
-| **🤖 Agentic AI** | Model Context Protocol (MCP), Tool Calling, Structured Outputs, Multi-Agent Workflows *(+ kullandığın 1 framework: ör. LangGraph / PydanticAI / Claude Agent SDK)* |
-| **🔐 Cybersecurity** | Web & API Security (OWASP Top 10 / API Top 10), Burp Suite, SIEM & Detection Engineering (Wazuh), MITRE ATT&CK, Threat Hunting, Wireshark, Nmap |
-| **💻 Engineering & Infra** | Python, Go, C# (.NET 9 / EF Core), SQL, REST APIs, JWT / OAuth 2.0 & RBAC, Docker, Linux (Ubuntu, Kali), Bash, Git |
+| **🛡️ AI & Agent Security** | OWASP Top 10 for LLM Applications, Agentic Top 10 (ASI), Prompt Injection & LLM Red-Teaming, MCP Security, Zero-Trust Architecture for Agents, Guardrails & Evals |
+| **🔐 Cybersecurity** | Web & API Security, Burp Suite, SIEM & Detection Engineering (Wazuh), MITRE ATT&CK, Threat Hunting, Wireshark, Nmap |
+| **🤖 Agentic AI** | Model Context Protocol (MCP), Tool Calling, Structured Outputs, Multi-Agent Workflows, LangGraph  |
+| **💻 Engineering & Infra** | Python, Go, Java, C# (.NET 9), SQL, REST APIs, JWT / OAuth 2.0 & RBAC, Docker, Linux (Ubuntu, Kali), Bash, Git |
 
 ## 💼 Experience
 
