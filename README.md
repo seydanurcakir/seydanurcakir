@@ -7,7 +7,7 @@
 - 🎓 B.Sc. Computer Engineering (English), **Düzce University** (expected 2027)
 - 🤖 Currently **Agentic AI Developer** at **GNDLF Technologies** (Stockholm)
 - 🛡️ Focused on **AI agent security**: prompt injection, LLM red-teaming and Zero Trust for agents
-- 💼 Previously 2× intern at **NARPOS**: QA & Testing(2023) and Backend Development(2025)
+- 💼 Previously 2× intern at **NARPOS**: QA & Testing (2023) and Backend Development (2025)
 - 📍 İstanbul · Open to **Cybersecurity & Agentic AI** opportunities
 - 📫 How to reach me: **seydanurrcakir@gmail.com**
 
@@ -31,16 +31,14 @@
 - 💼 **[LLM-Wiki-Jobs](https://github.com/seydanurcakir/LLM-Wiki-Jobs)** · *Python, Obsidian, LLMs*
   AI-maintained job market knowledge base built on Andrej Karpathy's LLM Wiki pattern, with a dashboard that matches CVs to job postings.
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Focus & Stack
 
-| 💻 Languages & Frameworks | 🛡️ Security, AI & Tools |
-|---------------------------|-------------------------|
-| 🔹 Python, Go | 🔸 Prompt Injection & LLM Red-Teaming |
-| 🔹 TypeScript, React, Three.js | 🔸 Ollama, promptfoo |
-| 🔹 C#, .NET 9, Entity Framework Core | 🔸 OWASP Top 10, SIEM (Wazuh) |
-| 🔹 Java, JavaScript, HTML/CSS | 🔸 Wireshark, Nmap |
-| 🔹 Flutter, MS SQL Server | 🔸 Linux (Ubuntu, Kali), Windows Server |
-| 🔹 Testing: Manual, Regression, Unit | 🔸 Git, JIRA, VirtualBox |
+| Area | Focus & Tools |
+|------|---------------|
+| **🛡️ AI & Agent Security** | LLM Red-Teaming, Prompt Injection, Zero-Trust Architecture for Agents |
+| **🔐 Cybersecurity** | Web & API Security (OWASP Top 10 / API Top 10), Burp Suite, SIEM & Detection Rules (Wazuh), Threat Hunting, Wireshark, Nmap |
+| **💻 Engineering & Backend** | Python, Go, C# (.NET 9 / EF Core), SQL, REST APIs, JWT & RBAC |
+| **⚙️ Systems & Workflow** | Linux (Ubuntu, Kali), Bash, Git |
 
 ## 💼 Experience
 
@@ -54,6 +52,8 @@
 
 - **BİLMÖK** (Computer Engineering Students Congress) · Executive Board Member *(Mar 2024 – Present)*
   Re-elected for a second 2-year term; managing events, logistics and budget for Turkey's largest national Computer Engineering students congress.
+- **DÜSİBER** (Düzce University Cybersecurity Community) · Head of Organization Committee *(Sep 2026 – Present)*
+  Leading event strategy and operations—organizing technical workshops, CTF competitions, speaker sessions and industry collaborations to grow hands-on security culture on campus.
 
 ---
 <p align="center">⭐ Thanks for visiting!</p>
